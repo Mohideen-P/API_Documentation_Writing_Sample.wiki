@@ -1,23 +1,33 @@
 This is the API technical writing portfolio of Mohideen,
 
-# Sample Stripe API Documentation,
+# Sample Strive API Documentation,
 ## Introduction  
--> What is stripe; What this stripe API all about; This is API for finance management .......
-## How to connect to the stripe API 
-... To connect to the stripe API, you need to use the https://api.stripe.com base url
+-> What is stripe; What this strive API all about; This API is for time management .......
+## How to connect to the strive API 
+... To connect to the strive API, you need to use the https://api.strive.com base url
 You also need to register for an account in stripe.com
 
 ## How to authenticate to stripe API
-Get the key > secret key
-Type of authentication; 
+* Login to Stripe API
+* Search `API Key` in the search dialogue box.
+* Select the Developer > API Key.
+* Select the secret key from the standard key list.
+![image](https://github.com/user-attachments/assets/7fa577d9-ef1f-4fa7-ad6d-24b11c69deff)
+
+## Authentication
+Explain the type of authentication required for this task; 
 Bearer token, give an example. 
+![image](https://github.com/user-attachments/assets/24b069da-77ed-4429-87bf-15699bb15bce)
+
 Authentication: Bearer token: sk_test_51QlT9GHhGCjAd5FiKGJJmabaIae92JshMADMd8fP69tlbmo0Gq4DXjjLKX8SlJsSQz4yoI9aZMQijlB9MJ2NOizc00e2Y85dSv:
 
 ## Request and Responses
 What are the types of requests you can use?
 What are the types of responses you can get?
+
 200:Ok
-400 Bad request
+
+400:Bad request
 
 ## Explain the functionalities of the particular API
 List all the functionalities of the API
@@ -80,8 +90,44 @@ Response code: `400 Bad request`
     `}`
 `}`
 
+### Price
+You can use this to search and create the price of the item.
 
+`GET` and `POST` operations are possible for this request!
 
+End-point for this `GET` operation:
 
+`{{baseUrl}}/v1/prices`
 
+#### Response
+
+Responses will return standard codes:
+
+Response Code: `200: Ok`
+
+`{`
+    `"object": "list",`
+    `"data": [],`
+    `"has_more": false,`
+    `"url": "/v1/prices"`
+`}`
+
+End-point for this `POST` operation:
+
+`{{baseUrl}}/v1/prices`
+
+#### Response
+
+Responses will return standard codes:
+
+Response Code: `400: Bad request`
+
+`{`
+    `"error": {`
+        `"message": "Invalid currency: <string>. Stripe currently supports these currencies: usd, aed, afn, all, amd, ang, aoa, ars, aud, awg, azn, bam, bbd, bdt, bgn, bhd, bif, bmd, bnd, bob, brl, bsd, bwp, byn, bzd, cad, cdf, chf, clp, cny, cop, crc, cve, czk, djf, dkk, dop, dzd, egp, etb, eur, fjd, fkp, gbp, gel, gip, gmd, gnf, gtq, gyd, hkd, hnl, hrk, htg, huf, idr, ils, inr, isk, jmd, jod, jpy, kes, kgs, khr, kmf, krw, kwd, kyd, kzt, lak, lbp, lkr, lrd, lsl, mad, mdl, mga, mkd, mmk, mnt, mop, mur, mvr, mwk, mxn, myr, mzn, nad, ngn, nio, nok, npr, nzd, omr, pab, pen, pgk, php, pkr, pln, pyg, qar, ron, rsd, rub, rwf, sar, sbd, scr, sek, sgd, shp, sle, sos, srd, std, szl, thb, tjs, tnd, top, try, ttd, twd, tzs, uah, ugx, uyu, uzs, vnd, vuv, wst, xaf, xcd, xof, xpf, yer, zar, zmw, usdc, btn, ghs, eek, lvl, svc, vef, ltl, sll, mro",`
+        `"param": "currency",`
+        `"request_log_url": "https://dashboard.stripe.com/test/logs/req_ZxI7G6WvhaINvF?t=1737987272",`
+        `"type": "invalid_request_error"`
+    `}`
+`}`
 
