@@ -1,6 +1,32 @@
 This is the API technical writing portfolio of Mohideen,
 
+For more info reach out to [mohideenhaji4786@gmail.com](mailto:mohideenhaji4786@gmail.com)
+
+# Table of Contents
+- [Sample Strive API Documentation](#Sample-Strive-API-Documentation)
+- [Introduction](#Introduction)
+- [How to connect to the strive API](#How-to-connect-to-the-strive-API)
+- [How to authenticate to stripe API](#How-to-authenticate-to-strive-API)
+- [Balance](#Balance)
+  - [Request](#Request)
+  - [Response](#Response)
+  - [Parameters](#Parameters)
+- [Price](#Price)
+  - [Request](#Request)
+  - [Response](#Response)
+ 
 # Sample Strive API Documentation,
+
+This is a postman collection covering the Strive API. See https://strive.com/docs/api for more details.
+
+For API information on API see reference link attached below, 
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=s7wmiS2mSXY"> 
+		<img src="https://img.youtube.com/vi/s7wmiS2mSXY/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 ## Introduction  
 -> What is stripe; What this strive API all about; This API is for time management .......
 ## How to connect to the strive API 
@@ -19,15 +45,17 @@ Explain the type of authentication required for this task;
 Bearer token, give an example. 
 ![image](https://github.com/user-attachments/assets/24b069da-77ed-4429-87bf-15699bb15bce)
 
-Authentication: Bearer token: sk_test_51QlT9GHhGCjAd5FiKGJJmabaIae92JshMADMd8fP69tlbmo0Gq4DXjjLKX8SlJsSQz4yoI9aZMQijlB9MJ2NOizc00e2Y85dSv:
+**Authentication:** **Bearer token:** sk_test_51QlT9GHhGCjAd5FiKGJJmabaIae92JshMADMd8fP69tlbmo0Gq4DXjjLKX8SlJsSQz4yoI9aZMQijlB9MJ2NOizc00e2Y85dSv:
 
 ## Request and Responses
 What are the types of requests you can use?
 What are the types of responses you can get?
 
-200:Ok
-
-400:Bad request
+| Status Code| Description |
+| --- | ---|
+| 200 | Ok |
+| 400 | Bad request |
+| 500 | Server error |
 
 ## Explain the functionalities of the particular API
 List all the functionalities of the API
@@ -39,10 +67,14 @@ As a developer using the stripe API you can,
 ### Balance
 You can use the balance request to find out the amount available in the credit card
 
+#### Request
+
 `GET` operation is only possible for this request!
 End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
+
+`GET` 'https://api.strive.com//v1/balance'
 
 #### Responses
 
@@ -91,9 +123,14 @@ Response code: `400 Bad request`
 `}`
 
 ### Price
+
 You can use this to search and create the price of the item.
 
 `GET` and `POST` operations are possible for this request!
+
+#### Request
+
+'GET' 'https://api.strive.com//v1/prices/search?query=<string>'
 
 End-point for this `GET` operation:
 
@@ -130,4 +167,10 @@ Response Code: `400: Bad request`
         `"type": "invalid_request_error"`
     `}`
 `}`
+
+
+
+
+
+
 
