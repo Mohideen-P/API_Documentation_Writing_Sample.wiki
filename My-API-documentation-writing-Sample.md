@@ -7,6 +7,7 @@ For more info reach out to [mohideenhaji4786@gmail.com](mailto:mohideenhaji4786@
 - [Introduction](#Introduction)
 - [How to connect to the strive API](#How-to-connect-to-the-strive-API)
 - [How to authenticate to stripe API](#How-to-authenticate-to-strive-API)
+- [Request and Responses](#Request-and-Responses)
 - [Balance](#Balance)
   - [Request](#Request)
   - [Response](#Response)
