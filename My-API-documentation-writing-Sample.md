@@ -1,6 +1,4 @@
-This is the API technical writing portfolio of Mohideen,
-
-For more info reach out to [mohideenhaji4786@gmail.com](mailto:mohideenhaji4786@gmail.com)
+> Disclaimer: This is example software documentation and help content on GitHub Wiki for Mohideen's technical writing portfolio . This is for example purposes only. Content in this guide may be incorrect or outdated. For more info reach out to [mohideenhaji4786@gmail.com](mailto:mohideenhaji4786@gmail.com)
 
 # Table of Contents
 - [Sample Strive API Documentation](#Sample-Strive-API-Documentation)
